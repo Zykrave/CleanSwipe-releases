@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="CleanSwipe icon" width="180">
+</p>
+
 # CleanSwipe
 
 An offline Android file cleaner. Swipe through your photos, videos, and documents one card at a time, keep what matters, and send the rest to a recoverable Trash Bin.
