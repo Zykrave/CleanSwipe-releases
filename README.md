@@ -37,6 +37,19 @@ Requires Android 7.0 (API 24) or newer.
 
 Duplicates and similar photos are never deleted automatically. You always review them first.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/photo-1.jpeg" alt="CleanSwipe screenshot 1" width="220">
+  <img src="screenshots/photo-2.jpeg" alt="CleanSwipe screenshot 2" width="220">
+  <img src="screenshots/photo-3.jpeg" alt="CleanSwipe screenshot 3" width="220">
+</p>
+
+<p align="center">
+  <img src="screenshots/photo-4.jpeg" alt="CleanSwipe screenshot 4" width="220">
+  <img src="screenshots/photo-5.jpeg" alt="CleanSwipe screenshot 5" width="220">
+</p>
+
 ## Privacy
 
 CleanSwipe works fully offline. It reads your media through Android's MediaStore and any folders you choose. It does not collect, upload, or share any data.
