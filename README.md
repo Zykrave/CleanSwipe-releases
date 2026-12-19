@@ -4,7 +4,7 @@
 
 # CleanSwipe
 
-An offline Android file cleaner. Swipe through your photos, videos, and documents one card at a time, keep what matters, and send the rest to a recoverable Trash Bin.
+An offline Android file cleaner. Internet permission only for update check. Swipe through your photos, videos, and documents one card at a time, keep what matters, and send the rest to a recoverable Trash Bin.
 
 Everything runs on your device. CleanSwipe requests **no network permission**, so no file, thumbnail, or hash ever leaves your phone.
 
